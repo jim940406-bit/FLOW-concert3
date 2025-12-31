@@ -1,0 +1,145 @@
+/* 全域設定 */
+body {
+    background-color: #000; /* 黑色背景 */
+    color: #fff; /* 白色文字 */
+    font-family: "Microsoft JhengHei", "Helvetica Neue", sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+a { text-decoration: none; color: #fff; transition: 0.3s; }
+ul { list-style: none; padding: 0; }
+
+/* 導覽列 */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-sizing: border-box;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+.logo { font-size: 24px; font-weight: bold; letter-spacing: 2px; }
+.menu { display: flex; gap: 30px; }
+.menu a:hover { color: #aaa; }
+.buy-btn {
+    border: 1px solid #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+.buy-btn:hover { background-color: #fff; color: #000; }
+
+/* 通用容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* 主視覺 Hero */
+#hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(45deg, #111, #333); /* 暫時用漸層代替圖片 */
+    margin-top: 60px;
+}
+
+#hero h1 { font-size: 60px; margin-bottom: 0; line-height: 1.2; }
+#hero h2 { font-size: 40px; font-weight: 300; margin-top: 10px; color: #ccc; }
+.subtitle { letter-spacing: 5px; margin-top: 20px; font-size: 14px; }
+
+/* 概念文字區 */
+#concept { padding: 80px 20px; background-color: #0a0a0a; }
+#concept h3 { font-size: 28px; margin-bottom: 30px; }
+#concept p { font-size: 16px; color: #ccc; max-width: 800px; margin: 0 auto 20px; }
+
+/* 新歌介紹 (Flex 排版) */
+.flex-box {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.song-img, .song-info { flex: 1; }
+.song-info h2 { font-size: 36px; margin-bottom: 5px; }
+.song-info h3 { font-size: 20px; color: #888; margin-bottom: 20px; }
+.lyrics { font-style: italic; color: #aaa; border-left: 3px solid #fff; padding-left: 15px; }
+.desc { font-size: 14px; color: #666; margin-top: 20px; }
+
+/* 演出資訊 */
+#info { background-color: #111; }
+.section-title { font-size: 30px; border-bottom: 2px solid #fff; display: inline-block; padding-bottom: 10px; margin-bottom: 40px; }
+.info-list li { font-size: 18px; margin-bottom: 15px; }
+
+/* 票價與座位圖 */
+#ticket-map { background-color: #000; }
+.seat-map-container { margin-bottom: 40px; }
+
+.price-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.price-item {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #fff;
+    min-width: 100px;
+}
+
+/* 依照 PDF 的顏色大致模擬 */
+.p-6888 { background-color: #5d4856; } /* 類似 PDF 中的深紫色 */
+.p-6600 { background-color: #4b6cb7; } /* 類似 PDF 中的藍色 */
+.p-5800 { background-color: #d4a572; } /* 類似 PDF 中的金色 */
+.p-5200 { background-color: #9b59b6; } /* 紫色 */
+.p-4800 { background-color: #34495e; } /* 深藍灰 */
+.p-3800 { background-color: #95a5a6; } /* 灰色 */
+
+/* 場館地圖 */
+.map-flex { display: flex; gap: 20px; }
+.map-box { flex: 1; border: 1px solid #333; padding: 10px; }
+
+/* 圖片佔位符 (因為沒有真實圖片) */
+.placeholder-img {
+    width: 100%;
+    height: 300px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    border: 1px dashed #444;
+}
+.placeholder-img-large {
+    width: 100%;
+    height: 500px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    border: 1px dashed #444;
+}
+
+/* 手機版響應式調整 */
+@media (max-width: 768px) {
+    .menu { display: none; } /* 手機版暫時隱藏選單 */
+    #hero h1 { font-size: 40px; }
+    .flex-box { flex-direction: column; }
+    .map-flex { flex-direction: column; }
+}
